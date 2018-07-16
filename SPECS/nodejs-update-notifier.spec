@@ -7,7 +7,7 @@
 Summary:       Update notifications for your CLI app
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       0.6.0
-Release:       4%{?dist}
+Release:       5%{?dist}
 License:       BSD
 URL:           https://github.com/yeoman/update-notifier
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -35,6 +35,9 @@ cp -pr *.js package.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.6.0-5
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Tue Feb 16 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.6.0-4
 - Use macro in -runtime dependency
 
